@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Suivi de Commande - Sama Menuiserie</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        :root { --color-wood: #A0522D; --color-beige: #F5EBDC; }
+        body { font-family: 'Poppins', sans-serif; background-color: var(--color-beige); }
+        h1 { font-family: 'Playfair Display', serif; }
+        .text-wood { color: var(--color-wood); }
+        .bg-wood { background-color: var(--color-wood); }
+    </style>
+</head>
+<body class="text-stone-800">
+
+    <nav class="sticky top-0 z-50 bg-white shadow-md px-6 py-4 flex justify-between items-center">
+        <a href="index.html" class="flex items-center gap-2">
+            <span class="text-2xl font-bold text-wood">Sama</span>
+            <span class="text-2xl font-light italic">Menuiserie</span>
+        </a>
+        <div class="hidden md:flex gap-8 font-medium text-stone-600">
+            <a href="index.html" class="hover:text-wood transition">Accueil</a>
+            <a href="catalogue.html" class="hover:text-wood transition">Catalogue</a>
+            <a href="devis.html" class="hover:text-wood transition">Commander</a>
+            <a href="suivi.html" class="text-wood font-bold">Suivi</a>
+        </div>
+        <a href="atelier.html" class="bg-wood text-white px-5 py-2 rounded-full font-semibold hover:bg-stone-800 transition text-sm">
+            Espace Artisan
+        </a>
+    </nav>
+
+    <main class="py-10 px-6">
+        <div class="max-w-md mx-auto">
+            
+            <div class="bg-white rounded-3xl p-6 shadow-sm border border-stone-200 mb-6">
+                <div class="flex justify-between items-start mb-4">
+                    <div>
+                        <p class="text-xs text-stone-400 uppercase font-bold tracking-widest">N° Commande</p>
+                        <h2 class="text-xl font-bold">#SM-2026-085</h2>
+                    </div>
+                    <span class="bg-orange-100 text-orange-700 text-[10px] font-bold px-3 py-1 rounded-full uppercase">En cours</span>
+                </div>
+                <div class="border-t border-stone-100 pt-4 flex gap-4 items-center">
+                    <div class="w-12 h-12 bg-stone-100 rounded-lg flex items-center justify-center text-2xl">🛏️</div>
+                    <div>
+                        <p class="font-semibold text-sm">Lit Royal Iroko</p>
+                        <p class="text-xs text-stone-500">Artisan : Atelier Moussa, Thiès</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-3xl p-8 shadow-sm border border-stone-200">
+                <h3 class="font-bold text-lg mb-8">État d'avancement</h3>
+                
+                <div class="space-y-10 relative">
+                    <div class="absolute left-[15px] top-2 bottom-2 w-0.5 bg-stone-100"></div>
+
+                    <div class="relative flex items-start gap-6">
+                        <div class="w-8 h-8 rounded-full bg-green-500 text-white flex items-center justify-center z-10 shadow-lg shadow-green-100">
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="5 13l4 4L19 7"></path></svg>
+                        </div>
+                        <div>
+                            <p class="font-bold text-sm">Commande validée</p>
+                            <p class="text-xs text-stone-400">10 Mars 2026</p>
+                        </div>
+                    </div>
+
+                    <div class="relative flex items-start gap-6">
+                        <div class="w-8 h-8 rounded-full bg-wood text-white flex items-center justify-center z-10 animate-pulse shadow-lg shadow-orange-100">
+                            <span class="text-xs">2</span>
+                        </div>
+                        <div>
+                            <p class="font-bold text-sm text-wood uppercase tracking-tight">Fabrication : Découpe du bois</p>
+                            <p class="text-xs text-stone-500 mt-1">L'artisan a commencé le travail sur votre bois d'Iroko.</p>
+                        </div>
+                    </div>
+
+                    <div class="relative flex items-start gap-6 opacity-40">
+                        <div class="w-8 h-8 rounded-full bg-stone-200 text-stone-500 flex items-center justify-center z-10">
+                            <span class="text-xs">3</span>
+                        </div>
+                        <div>
+                            <p class="font-bold text-sm">Finition et Vernis</p>
+                            <p class="text-xs text-stone-400">Prévu pour le 18 Mars</p>
+                        </div>
+                    </div>
+
+                    <div class="relative flex items-start gap-6 opacity-40">
+                        <div class="w-8 h-8 rounded-full bg-stone-200 text-stone-500 flex items-center justify-center z-10">
+                            <span class="text-xs">4</span>
+                        </div>
+                        <div>
+                            <p class="font-bold text-sm">Livraison à domicile</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <a href="https://wa.me/221xxxxxxxxx" class="mt-6 flex items-center justify-center gap-2 w-full bg-[#25D366] text-white py-4 rounded-2xl font-bold shadow-lg hover:opacity-90 transition">
+                <span>WhatsApp l'Artisan</span>
+            </a>
+        </div>
+    </main>
+
+    <footer class="py-10 text-center text-stone-400 text-[10px] uppercase tracking-tighter">
+        Propulsé par le réseau Sama Menuiserie - MagentaTech
+    </footer>
+
+</body>
+</html>

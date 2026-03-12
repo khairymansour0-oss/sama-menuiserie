@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catalogue - Sama Menuiserie</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        :root { --color-wood: #A0522D; --color-beige: #F5EBDC; }
+        body { font-family: 'Poppins', sans-serif; background-color: var(--color-beige); }
+        h1, h2, h3 { font-family: 'Playfair Display', serif; }
+        .text-wood { color: var(--color-wood); }
+        .bg-wood { background-color: var(--color-wood); }
+    </style>
+</head>
+<body class="text-stone-800">
+
+    <nav class="sticky top-0 z-50 bg-white shadow-md px-6 py-4 flex justify-between items-center">
+        <a href="index.html" class="flex items-center gap-2">
+            <span class="text-2xl font-bold text-wood">Sama</span>
+            <span class="text-2xl font-light italic">Menuiserie</span>
+        </a>
+        <div class="hidden md:flex gap-8 font-medium text-stone-600">
+            <a href="index.html" class="hover:text-wood transition">Accueil</a>
+            <a href="catalogue.html" class="text-wood font-bold">Catalogue</a>
+            <a href="devis.html" class="hover:text-wood transition">Commander</a>
+            <a href="suivi.html" class="hover:text-wood transition">Suivi</a>
+        </div>
+        <a href="atelier.html" class="bg-wood text-white px-5 py-2 rounded-full font-semibold hover:bg-stone-800 transition text-sm">
+            Espace Artisan
+        </a>
+    </nav>
+
+    <header class="py-12 px-6 text-center">
+        <h1 class="text-4xl font-bold text-stone-900 mb-4">Nos Créations</h1>
+        <p class="text-stone-600 max-w-xl mx-auto">Découvrez nos modèles de base. Chaque pièce peut être personnalisée selon vos dimensions et votre essence de bois préférée.</p>
+        
+        <div class="flex flex-wrap justify-center gap-3 mt-8">
+            <button class="bg-wood text-white px-4 py-2 rounded-full text-sm font-medium">Tous</button>
+            <button class="bg-white border border-stone-200 px-4 py-2 rounded-full text-sm font-medium hover:border-wood transition">Chambre</button>
+            <button class="bg-white border border-stone-200 px-4 py-2 rounded-full text-sm font-medium hover:border-wood transition">Salon</button>
+            <button class="bg-white border border-stone-200 px-4 py-2 rounded-full text-sm font-medium hover:border-wood transition">Bureau</button>
+        </div>
+    </header>
+
+    <main class="max-w-6xl mx-auto px-6 pb-20 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        
+        <div class="bg-white rounded-3xl overflow-hidden shadow-sm border border-stone-200 group">
+            <div class="h-64 bg-stone-100 flex items-center justify-center text-6xl group-hover:scale-110 transition duration-500">🪑</div>
+            <div class="p-6">
+                <span class="text-xs font-bold text-wood uppercase tracking-widest">Salon</span>
+                <h3 class="text-xl font-bold mt-1 mb-2">Fauteuil "Thiès"</h3>
+                <p class="text-stone-500 text-sm mb-6">Un design minimaliste en bois de Samba, parfait pour les espaces modernes.</p>
+                <div class="flex justify-between items-center">
+                    <span class="font-bold text-lg">Sur devis</span>
+                    <a href="devis.html" class="text-wood font-semibold hover:underline">Personnaliser →</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="bg-white rounded-3xl overflow-hidden shadow-sm border border-stone-200 group">
+            <div class="h-64 bg-stone-100 flex items-center justify-center text-6xl group-hover:scale-110 transition duration-500">🛏️</div>
+            <div class="p-6">
+                <span class="text-xs font-bold text-wood uppercase tracking-widest">Chambre</span>
+                <h3 class="text-xl font-bold mt-1 mb-2">Lit Royal Iroko</h3>
+                <p class="text-stone-500 text-sm mb-6">Structure massive en bois d'Iroko sculpté à la main par nos artisans.</p>
+                <div class="flex justify-between items-center">
+                    <span class="font-bold text-lg">Sur devis</span>
+                    <a href="devis.html" class="text-wood font-semibold hover:underline">Personnaliser →</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="bg-white rounded-3xl overflow-hidden shadow-sm border border-stone-200 group">
+            <div class="h-64 bg-stone-100 flex items-center justify-center text-6xl group-hover:scale-110 transition duration-500">📂</div>
+            <div class="p-6">
+                <span class="text-xs font-bold text-wood uppercase tracking-widest">Bureau</span>
+                <h3 class="text-xl font-bold mt-1 mb-2">Bureau "GCO"</h3>
+                <p class="text-stone-500 text-sm mb-6">Optimisé pour le travail, avec des rangements en bois de Teck robustes.</p>
+                <div class="flex justify-between items-center">
+                    <span class="font-bold text-lg">Sur devis</span>
+                    <a href="devis.html" class="text-wood font-semibold hover:underline">Personnaliser →</a>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <footer class="bg-stone-900 text-stone-500 py-10 text-center">
+        <p>© 2026 Sama Menuiserie - MagentaTech</p>
+    </footer>
+
+</body>
+</html>
